@@ -1,0 +1,42 @@
+{
+  "clinic_name": "Örnek Dental Klinik",
+
+  "address": "Ankara, Çankaya",
+
+  "phone": "0312 555 55 55",
+
+  "working_hours": {
+    "weekday": "09:00-18:00",
+    "saturday": "09:00-14:00"
+  },
+
+  "services": [
+    {
+      "name": "İmplant Tedavisi",
+      "price": "15000 TL'den başlamaktadır"
+    },
+    {
+      "name": "Kanal Tedavisi",
+      "price": "5000 TL'den başlamaktadır"
+    },
+    {
+      "name": "Diş Beyazlatma",
+      "price": "4000 TL'den başlamaktadır"
+    }
+  ],
+
+  "faq": [
+    {
+      "keywords": ["telefon", "numara", "iletişim"],
+      "answer": "Telefon numaramız: 0312 555 55 55"
+    },
+    {
+      "keywords": ["adres", "konum", "nerede"],
+      "answer": "Kliniğimiz Ankara Çankaya'da bulunmaktadır."
+    },
+    {
+      "keywords": ["çalışma saatleri", "mesai", "kaçta açılıyor"],
+      "answer": "Hafta içi 09:00-18:00, Cumartesi 09:00-14:00 saatleri arasında hizmet vermekteyiz."
+    }
+  ]
+}
